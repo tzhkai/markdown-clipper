@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <span class="logo">📋 <span data-i18n="title">Markdown Clipper</span></span>
+  </div>
+
+  <div id="loading" class="loading" data-i18n="extracting">正在提取页面内容…</div>
+
+  <div id="preview-wrap" class="preview-wrap" style="display:none">
+    <div class="toolbar">
+      <span class="stat" id="stat"></span>
+      <div class="actions">
+        <button id="btn-copy" class="btn primary" data-i18n="copy">📋 复制</button>
+        <button id="btn-download" class="btn" data-i18n="download">💾 下载 .md</button>
+        <button id="btn-open" class="btn" data-i18n="open_editor">📝 打开编辑器</button>
+      </div>
+    </div>
+    <div class="preview" id="preview"></div>
+  </div>
+
+  <div id="error" class="error" style="display:none" data-i18n="error">提取失败，请刷新页面后重试</div>
+
+  <script src="i18n.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
